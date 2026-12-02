@@ -297,6 +297,12 @@ ul,ol{margin:0;padding:0;list-style:none}
   body{font-size:17px}
   .btn__long{display:none}
   .btn__short{display:inline}
+  .header__in{gap:10px}
+  .brand{gap:8px}
+  .brand__ico{width:30px;height:24px}
+  .brand__t{font-size:16px;max-width:110px;line-height:1.15}
+  .brand__s{display:none}
+  .btn--head{padding:10px 14px;font-size:14.5px}
   .hero__cta .btn{width:100%}
   .hero__note{font-size:16px;padding:8px 12px}
   .pro__list button{font-size:15.5px;padding:11px 16px}
